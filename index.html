@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SastaKart Deals by Sumant Kumar | Best Flipkart Sasta Saman & Loot Offers</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="top-strip">
+    🔥 Today's Flipkart Budget Loot Deals Live — Curated by <span>Sumant Kumar</span> | Deals starting at <span>₹79</span>
+  </div>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        🛒 SastaKart <span class="brand-badge">Deals</span>
+      </a>
+      <form id="globalSearchForm" class="nav-search" action="deals.html" method="get">
+        <input id="globalSearchInput" name="q" type="search" placeholder="Search earbuds, smartwatch, under ₹199...">
+        <button type="submit">Search</button>
+      </form>
+      <button id="menuToggleBtn" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+      <nav id="mainNavLinks" class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="deals.html" >All Deals</a>
+        <a href="categories.html" >Categories</a>
+        <a href="add-product.html" class="btn-live-nav">+ Live Product</a>
+        <a href="about.html" >About & Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-pill">⚡ Verified Flipkart Budget Finds • Updated Daily</span>
+        <h1>Flipkart Ka Sabse Sasta Saman Ab Ek Jagah!</h1>
+        <p>
+          Handpicked loot deals, earbuds, smartwatches, mobile accessories aur daily essentials up to 80% OFF. Curated by <strong>Sumant Kumar</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="deals.html" class="btn btn-accent">🔥 Explore All Live Deals</a>
+          <a href="add-product.html" class="btn btn-white">➕ Add New Product Live</a>
+          <a href="deals.html?max=199" class="btn btn-white">⚡ Under ₹199 Loot</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 style="margin-bottom:12px;font-size:1.05rem;">📊 Live Store Snapshot</h3>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong data-live-count>8</strong>
+            <span>Live Flipkart Products</span>
+          </div>
+          <div class="stat-box">
+            <strong>Up to 82%</strong>
+            <span>Maximum Deal Discount</span>
+          </div>
+          <div class="stat-box">
+            <strong>₹79</strong>
+            <span>Starting Loot Price</span>
+          </div>
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span>Direct Flipkart Checkout</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Shop By Budget Category</h2>
+          <p>Tap any category to open filtered live Flipkart products</p>
+        </div>
+        <a href="categories.html" class="btn btn-outline">View All Categories →</a>
+      </div>
+      <div class="category-grid">
+        <a href="deals.html?cat=Electronics%20%26%20Audio" class="cat-card">
+          <div class="cat-icon">🎧</div>
+          <h3>Electronics & Audio</h3>
+          <span>Earbuds, Watches, Speakers</span>
+        </a>
+        <a href="deals.html?cat=Mobile%20Accessories" class="cat-card">
+          <div class="cat-icon">📱</div>
+          <h3>Mobile Accessories</h3>
+          <span>Cables, Stands, Covers</span>
+        </a>
+        <a href="deals.html?cat=Gaming%20%26%20Study" class="cat-card">
+          <div class="cat-icon">🎮</div>
+          <h3>Gaming & Study</h3>
+          <span>Sleeves, Lamps, Gear</span>
+        </a>
+        <a href="deals.html?cat=Fashion%20%26%20Footwear" class="cat-card">
+          <div class="cat-icon">👟</div>
+          <h3>Fashion & Footwear</h3>
+          <span>Sneakers, T-Shirts, Bags</span>
+        </a>
+        <a href="deals.html?cat=Home%20%26%20Kitchen" class="cat-card">
+          <div class="cat-icon">🏠</div>
+          <h3>Home & Kitchen</h3>
+          <span>Organizers, LED Lights</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Live Products Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>🔥 Latest Live Flipkart Deals</h2>
+          <p>Jo bhi product aap "+ Live Product" page se add karenge, wo yahan turant live dikhega</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="add-product.html" class="btn btn-primary">+ Live New Product</a>
+          <a href="deals.html" class="btn btn-outline">See All (<span data-live-count>8</span>) →</a>
+        </div>
+      </div>
+      <div id="homeProductGrid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Admin / Deal Submission Banner -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2 style="font-size:1.35rem;margin-bottom:6px;">Apna Naya Flipkart Affiliate Product Live Karein</h2>
+          <p style="font-size:0.92rem;color:#cbd5e1;max-width:600px;">
+            Product ka naam, MRP, offer price aur apna Flipkart / EarnKaro link daalein — 1 click me website par live card bankar dikhne lagega.
+          </p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="add-product.html" class="btn btn-accent">🚀 Open Live Publisher</a>
+          <a href="about.html" class="btn btn-white">Contact Sumant Kumar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>🛒 SastaKart Deals</h4>
+          <p style="font-size:0.88rem;line-height:1.6;">
+            Curated Flipkart sasta saman, daily loot offers, and verified under-₹499 gadgets managed by <strong>Sumant Kumar</strong>.
+          </p>
+          <p style="margin-top:10px;font-size:0.85rem;">
+            📧 <a href="mailto:shekharsumant123@gmail.com" style="color:#ffe500;">shekharsumant123@gmail.com</a>
+          </p>
+        </div>
+        <div>
+          <h4>Quick Pages</h4>
+          <ul>
+            <li><a href="index.html">🏠 Home Page</a></li>
+            <li><a href="deals.html">🔥 All Live Flipkart Deals</a></li>
+            <li><a href="categories.html">📂 Browse Categories</a></li>
+            <li><a href="add-product.html">➕ Add / Live New Product</a></li>
+            <li><a href="about.html">📞 About & Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Budget Price Filters</h4>
+          <ul>
+            <li><a href="deals.html?max=199">⚡ Loot Deals Under ₹199</a></li>
+            <li><a href="deals.html?max=499">💥 Best Finds Under ₹499</a></li>
+            <li><a href="deals.html?max=999">🎧 Gadgets Under ₹999</a></li>
+            <li><a href="deals.html?wish=1">❤️ My Saved Wishlist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Owner & Support</h4>
+          <ul>
+            <li>👤 Admin: <strong>Sumant Kumar</strong></li>
+            <li>✉️ <a href="mailto:shekharsumant123@gmail.com">shekharsumant123@gmail.com</a></li>
+            <li><a href="about.html#faq">❓ Affiliate Disclosure & FAQ</a></li>
+            <li><a href="add-product.html">⚙️ Manage Live Products</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SastaKart Deals — Designed & Managed by Sumant Kumar.</span>
+        <span>Affiliate Disclosure: Some links may earn a small commission at zero extra cost to you.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" class="active"><span>🏠</span>Home</a>
+    <a href="deals.html" ><span>🔥</span>Deals</a>
+    <a href="categories.html" ><span>📂</span>Categories</a>
+    <a href="add-product.html" ><span>➕</span>Live Add</a>
+    <a href="about.html" ><span>👤</span>Contact</a>
+  </nav>
+  <script src="assets/js/app.js"></script>
+  <script>
+    function renderCurrentPageProducts() {
+      const grid = document.getElementById("homeProductGrid");
+      if (!grid) return;
+      const products = getProducts();
+      grid.innerHTML = products.slice(0, 8).map(createProductCardHTML).join("");
+    }
+    document.addEventListener("DOMContentLoaded", renderCurrentPageProducts);
+  </script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About & Contact Sumant Kumar | SastaKart Deals</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="top-strip">
+    🔥 Today's Flipkart Budget Loot Deals Live — Curated by <span>Sumant Kumar</span> | Deals starting at <span>₹79</span>
+  </div>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        🛒 SastaKart <span class="brand-badge">Deals</span>
+      </a>
+      <form id="globalSearchForm" class="nav-search" action="deals.html" method="get">
+        <input id="globalSearchInput" name="q" type="search" placeholder="Search earbuds, smartwatch, under ₹199...">
+        <button type="submit">Search</button>
+      </form>
+      <button id="menuToggleBtn" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+      <nav id="mainNavLinks" class="nav-links">
+        <a href="index.html" >Home</a>
+        <a href="deals.html" >All Deals</a>
+        <a href="categories.html" >Categories</a>
+        <a href="add-product.html" class="btn-live-nav">+ Live Product</a>
+        <a href="about.html" class="active">About & Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h1 style="font-size:1.7rem;font-weight:800;">👤 About SastaKart & Contact</h1>
+          <p>Managed by <strong>Sumant Kumar</strong> — Helping shoppers find genuine budget deals on Flipkart</p>
+        </div>
+        <a href="deals.html" class="btn btn-primary">Browse Live Deals →</a>
+      </div>
+
+      <div class="info-grid" style="margin-bottom:28px;">
+        <div class="panel-card">
+          <h3>🎯 Hamara Mission</h3>
+          <p style="font-size:0.92rem;color:var(--text-muted);">
+            Flipkart par roz hazaron offers aate hain, lekin asli sasta aur high-rated saman dhundhna mushkil hota hai. <strong>SastaKart Deals</strong> par hum sirf best price-drop products, budget gadgets aur daily loot deals ko ek jagah live karte hain.
+          </p>
+        </div>
+        <div class="panel-card">
+          <h3>⚡ Kaise Kaam Karta Hai?</h3>
+          <p style="font-size:0.92rem;color:var(--text-muted);">
+            1. Apni pasand ka deal select karein.<br>
+            2. <strong>"Buy on Flipkart"</strong> button par tap karein.<br>
+            3. Seedha Flipkart app ya website par secure checkout & cash-on-delivery se order karein.
+          </p>
+        </div>
+        <div class="panel-card">
+          <h3>📬 Direct Owner Details</h3>
+          <p style="font-size:0.92rem;color:var(--text-muted);margin-bottom:10px;">
+            <strong>Founder & Admin:</strong> Sumant Kumar<br>
+            <strong>Email:</strong> <a href="mailto:shekharsumant123@gmail.com" style="color:var(--primary);font-weight:700;">shekharsumant123@gmail.com</a>
+          </p>
+          <button type="button" class="btn btn-outline" onclick="copyEmail()">📋 Copy Email Address</button>
+        </div>
+      </div>
+
+      <div class="admin-grid">
+        <!-- Contact / Deal Request Form -->
+        <div class="panel-card">
+          <h3>✉️ Send Message / Request a Product Deal</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Your Name *</label>
+                <input type="text" id="cName" required placeholder="Apna naam likhein">
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Your Email *</label>
+                <input type="email" id="cEmail" required placeholder="you@example.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cTopic">Subject</label>
+              <select id="cTopic">
+                <option value="Request a Sasta Product Deal">Request a Sasta Product Deal</option>
+                <option value="Business / Collaboration">Business / Collaboration</option>
+                <option value="Report Broken Link">Report Broken Link</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cMsg">Message *</label>
+              <textarea id="cMsg" rows="4" required placeholder="Kaunsa product sasta chahiye ya apna message likhein..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent">📨 Send Email to Sumant Kumar</button>
+          </form>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div id="faq">
+          <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:14px;">❓ Frequently Asked Questions</h3>
+          <div class="faq-item open">
+            <button type="button" class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+              <span>Kya yahan se order karne par extra charge lagta hai?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-a">
+              Bilkul nahi! Jab aap "Buy on Flipkart" par click karte hain to aap seedha official Flipkart par jaate hain aur wahi exact offer price pay karte hain.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+              <span>Naya Flipkart product live kaise add karein?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-a">
+              Upar menu me <strong>"+ Live Product"</strong> (`add-product.html`) par click karein, product details aur Flipkart/EarnKaro affiliate link bharein, aur Publish button dabate hi product live ho jayega.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+              <span>Admin Sumant Kumar se kaise contact karein?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-a">
+              Aap seedha <strong>shekharsumant123@gmail.com</strong> par email bhej sakte hain ya saath diye gaye contact form ka use kar sakte hain.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>🛒 SastaKart Deals</h4>
+          <p style="font-size:0.88rem;line-height:1.6;">
+            Curated Flipkart sasta saman, daily loot offers, and verified under-₹499 gadgets managed by <strong>Sumant Kumar</strong>.
+          </p>
+          <p style="margin-top:10px;font-size:0.85rem;">
+            📧 <a href="mailto:shekharsumant123@gmail.com" style="color:#ffe500;">shekharsumant123@gmail.com</a>
+          </p>
+        </div>
+        <div>
+          <h4>Quick Pages</h4>
+          <ul>
+            <li><a href="index.html">🏠 Home Page</a></li>
+            <li><a href="deals.html">🔥 All Live Flipkart Deals</a></li>
+            <li><a href="categories.html">📂 Browse Categories</a></li>
+            <li><a href="add-product.html">➕ Add / Live New Product</a></li>
+            <li><a href="about.html">📞 About & Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Budget Price Filters</h4>
+          <ul>
+            <li><a href="deals.html?max=199">⚡ Loot Deals Under ₹199</a></li>
+            <li><a href="deals.html?max=499">💥 Best Finds Under ₹499</a></li>
+            <li><a href="deals.html?max=999">🎧 Gadgets Under ₹999</a></li>
+            <li><a href="deals.html?wish=1">❤️ My Saved Wishlist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Owner & Support</h4>
+          <ul>
+            <li>👤 Admin: <strong>Sumant Kumar</strong></li>
+            <li>✉️ <a href="mailto:shekharsumant123@gmail.com">shekharsumant123@gmail.com</a></li>
+            <li><a href="about.html#faq">❓ Affiliate Disclosure & FAQ</a></li>
+            <li><a href="add-product.html">⚙️ Manage Live Products</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SastaKart Deals — Designed & Managed by Sumant Kumar.</span>
+        <span>Affiliate Disclosure: Some links may earn a small commission at zero extra cost to you.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" ><span>🏠</span>Home</a>
+    <a href="deals.html" ><span>🔥</span>Deals</a>
+    <a href="categories.html" ><span>📂</span>Categories</a>
+    <a href="add-product.html" ><span>➕</span>Live Add</a>
+    <a href="about.html" class="active"><span>👤</span>Contact</a>
+  </nav>
+  <script src="assets/js/app.js"></script>
+  <script>
+    function copyEmail() {
+      copyDealLink("shekharsumant123@gmail.com");
+      showToast("Email copied: shekharsumant123@gmail.com");
+    }
+
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("cName").value.trim();
+      const email = document.getElementById("cEmail").value.trim();
+      const topic = document.getElementById("cTopic").value;
+      const msg = document.getElementById("cMsg").value.trim();
+      const subject = encodeURIComponent(`[SastaKart] ${topic} - from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${msg}`);
+      showToast("Opening email client to send to Sumant Kumar...");
+      window.location.href = `mailto:shekharsumant123@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>

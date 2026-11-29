@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Live Flipkart Deals | SastaKart by Sumant Kumar</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="top-strip">
+    🔥 Today's Flipkart Budget Loot Deals Live — Curated by <span>Sumant Kumar</span> | Deals starting at <span>₹79</span>
+  </div>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        🛒 SastaKart <span class="brand-badge">Deals</span>
+      </a>
+      <form id="globalSearchForm" class="nav-search" action="deals.html" method="get">
+        <input id="globalSearchInput" name="q" type="search" placeholder="Search earbuds, smartwatch, under ₹199...">
+        <button type="submit">Search</button>
+      </form>
+      <button id="menuToggleBtn" class="menu-toggle" type="button" aria-label="Toggle Menu">☰</button>
+      <nav id="mainNavLinks" class="nav-links">
+        <a href="index.html" >Home</a>
+        <a href="deals.html" class="active">All Deals</a>
+        <a href="categories.html" >Categories</a>
+        <a href="add-product.html" class="btn-live-nav">+ Live Product</a>
+        <a href="about.html" >About & Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h1 style="font-size:1.7rem;font-weight:800;">🔥 All Live Flipkart Budget Deals</h1>
+          <p id="dealResultSubtitle">Showing all active deals curated by Sumant Kumar</p>
+        </div>
+        <a href="add-product.html" class="btn btn-accent">+ Add New Product Live</a>
+      </div>
+
+      <!-- Interactive Filter Bar -->
+      <div class="filter-bar">
+        <div class="filter-pills" id="categoryPills">
+          <button type="button" class="pill-btn active" data-cat="ALL">All Deals</button>
+          <button type="button" class="pill-btn" data-cat="Electronics & Audio">Electronics</button>
+          <button type="button" class="pill-btn" data-cat="Mobile Accessories">Mobile</button>
+          <button type="button" class="pill-btn" data-cat="Gaming & Study">Gaming & Study</button>
+          <button type="button" class="pill-btn" data-cat="Fashion & Footwear">Fashion</button>
+          <button type="button" class="pill-btn" data-cat="Home & Kitchen">Home</button>
+          <button type="button" class="pill-btn" data-cat="WISHLIST">❤️ Saved</button>
+        </div>
+        <div class="filter-controls">
+          <input type="search" id="dealSearchInput" placeholder="Filter by keyword...">
+          <select id="priceMaxSelect">
+            <option value="0">Any Price</option>
+            <option value="199">Under ₹199</option>
+            <option value="499">Under ₹499</option>
+            <option value="999">Under ₹999</option>
+          </select>
+          <select id="sortSelect">
+            <option value="newest">Newest Live First</option>
+            <option value="low-price">Price: Low to High</option>
+            <option value="high-discount">Highest % Discount</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="allDealsGrid" class="product-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>🛒 SastaKart Deals</h4>
+          <p style="font-size:0.88rem;line-height:1.6;">
+            Curated Flipkart sasta saman, daily loot offers, and verified under-₹499 gadgets managed by <strong>Sumant Kumar</strong>.
+          </p>
+          <p style="margin-top:10px;font-size:0.85rem;">
+            📧 <a href="mailto:shekharsumant123@gmail.com" style="color:#ffe500;">shekharsumant123@gmail.com</a>
+          </p>
+        </div>
+        <div>
+          <h4>Quick Pages</h4>
+          <ul>
+            <li><a href="index.html">🏠 Home Page</a></li>
+            <li><a href="deals.html">🔥 All Live Flipkart Deals</a></li>
+            <li><a href="categories.html">📂 Browse Categories</a></li>
+            <li><a href="add-product.html">➕ Add / Live New Product</a></li>
+            <li><a href="about.html">📞 About & Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Budget Price Filters</h4>
+          <ul>
+            <li><a href="deals.html?max=199">⚡ Loot Deals Under ₹199</a></li>
+            <li><a href="deals.html?max=499">💥 Best Finds Under ₹499</a></li>
+            <li><a href="deals.html?max=999">🎧 Gadgets Under ₹999</a></li>
+            <li><a href="deals.html?wish=1">❤️ My Saved Wishlist</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Owner & Support</h4>
+          <ul>
+            <li>👤 Admin: <strong>Sumant Kumar</strong></li>
+            <li>✉️ <a href="mailto:shekharsumant123@gmail.com">shekharsumant123@gmail.com</a></li>
+            <li><a href="about.html#faq">❓ Affiliate Disclosure & FAQ</a></li>
+            <li><a href="add-product.html">⚙️ Manage Live Products</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SastaKart Deals — Designed & Managed by Sumant Kumar.</span>
+        <span>Affiliate Disclosure: Some links may earn a small commission at zero extra cost to you.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="index.html" ><span>🏠</span>Home</a>
+    <a href="deals.html" class="active"><span>🔥</span>Deals</a>
+    <a href="categories.html" ><span>📂</span>Categories</a>
+    <a href="add-product.html" ><span>➕</span>Live Add</a>
+    <a href="about.html" ><span>👤</span>Contact</a>
+  </nav>
+  <script src="assets/js/app.js"></script>
+  <script>
+    let activeCategory = "ALL";
+
+    function syncUrlParams() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get("q");
+      const cat = params.get("cat");
+      const max = params.get("max");
+      const wish = params.get("wish");
+
+      if (q) {
+        document.getElementById("dealSearchInput").value = q;
+        const gInput = document.getElementById("globalSearchInput");
+        if (gInput) gInput.value = q;
+      }
+      if (max) {
+        document.getElementById("priceMaxSelect").value = max;
+      }
+      if (wish === "1") {
+        activeCategory = "WISHLIST";
+      } else if (cat) {
+        activeCategory = cat;
+      }
+
+      document.querySelectorAll("#categoryPills .pill-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === activeCategory);
+      });
+    }
+
+    function renderCurrentPageProducts() {
+      const grid = document.getElementById("allDealsGrid");
+      const subtitle = document.getElementById("dealResultSubtitle");
+      let items = getProducts();
+
+      const keyword = document.getElementById("dealSearchInput").value.trim().toLowerCase();
+      const maxPrice = Number(document.getElementById("priceMaxSelect").value || 0);
+      const sortBy = document.getElementById("sortSelect").value;
+      const wishlist = getWishlist();
+
+      if (activeCategory === "WISHLIST") {
+        items = items.filter(p => wishlist.includes(p.id));
+      } else if (activeCategory !== "ALL") {
+        items = items.filter(p => p.category === activeCategory);
+      }
+
+      if (keyword) {
+        items = items.filter(p =>
+          p.title.toLowerCase().includes(keyword) ||
+          (p.desc && p.desc.toLowerCase().includes(keyword)) ||
+          p.category.toLowerCase().includes(keyword)
+        );
+      }
+
+      if (maxPrice > 0) {
+        items = items.filter(p => Number(p.price) <= maxPrice);
+      }
+
+      if (sortBy === "low-price") {
+        items.sort((a, b) => Number(a.price) - Number(b.price));
+      } else if (sortBy === "high-discount") {
+        items.sort((a, b) => calcDiscount(b.mrp, b.price) - calcDiscount(a.mrp, a.price));
+      }
+
+      subtitle.textContent = `Showing ${items.length} live Flipkart deal${items.length === 1 ? "" : "s"}`;
+
+      if (items.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state">
+            <h3 style="margin-bottom:8px;">No matching deals found</h3>
+            <p style="color:var(--text-muted);margin-bottom:14px;">Try clearing filters or publish a new Flipkart deal right now.</p>
+            <button type="button" class="btn btn-outline" onclick="resetDealFilters()">Reset Filters</button>
+            <a href="add-product.html" class="btn btn-accent">+ Add Product</a>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items.map(createProductCardHTML).join("");
+    }
+
+    function resetDealFilters() {
+      activeCategory = "ALL";
+      document.getElementById("dealSearchInput").value = "";
+      document.getElementById("priceMaxSelect").value = "0";
+      document.getElementById("sortSelect").value = "newest";
+      document.querySelectorAll("#categoryPills .pill-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === "ALL");
+      });
+      renderCurrentPageProducts();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      syncUrlParams();
+      renderCurrentPageProducts();
+
+      document.querySelectorAll("#categoryPills .pill-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          document.querySelectorAll("#categoryPills .pill-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderCurrentPageProducts();
+        });
+      });
+
+      document.getElementById("dealSearchInput").addEventListener("input", renderCurrentPageProducts);
+      document.getElementById("priceMaxSelect").addEventListener("change", renderCurrentPageProducts);
+      document.getElementById("sortSelect").addEventListener("change", renderCurrentPageProducts);
+    });
+  </script>
+</body>
+</html>
